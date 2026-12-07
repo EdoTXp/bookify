@@ -5,8 +5,7 @@ import 'package:bookify/src/domain/services/local_database_service/local_databas
 class LocalDatabaseServiceImpl implements LocalDatabaseService {
   final LocalDatabase _database;
 
-  LocalDatabaseServiceImpl({required LocalDatabase database})
-    : _database = database;
+  LocalDatabaseServiceImpl({required this._database});
 
   @override
   Future<void> deleteDatabase() async {

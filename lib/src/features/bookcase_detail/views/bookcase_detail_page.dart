@@ -156,13 +156,11 @@ class _BookcaseDetailPageState extends State<BookcaseDetailPage> {
 
   Future<void> _popupMenuOnSelected(String value, BuildContext context) async {
     if (value == _popupMenuItemsSet.first) {
-      final result =
-          await Navigator.pushNamed(
-                context,
-                BookcaseInsertionPage.routeName,
-                arguments: _actualBookcase,
-              )
-              as List<Object?>?;
+      final result = await Navigator.pushNamed(
+        context,
+        BookcaseInsertionPage.routeName,
+        arguments: _actualBookcase,
+      ) as List<Object?>?;
 
       final bookcaseUpdated = result?[1] as BookcaseModel?;
 

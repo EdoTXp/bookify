@@ -45,8 +45,7 @@ class GoogleBooksDataSourceImpl implements RemoteBooksDataSource {
           'q': query,
           'printType': 'books',
           'orderBy': 'newest',
-          'fields':
-              'items(id,volumeInfo(title,authors,publisher,description,infoLink,pageCount,imageLinks/thumbnail,categories,averageRating,ratingsCount))',
+          'fields': 'items(id,volumeInfo(title,authors,publisher,description,infoLink,pageCount,imageLinks/thumbnail,categories,averageRating,ratingsCount))',
           'maxResults': 40,
           'key': _googleBooksApiKey,
         },

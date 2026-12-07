@@ -9,17 +9,15 @@ class UserHourTimeRepositoryImpl implements UserHourTimeRepository {
   final String _userHourTimeKey = 'userHourTime';
 
   const UserHourTimeRepositoryImpl({
-    required Storage storage,
-  }) : _storage = storage;
+    required this._storage,
+  });
 
   @override
   Future<UserHourTimeModel?> getUserHourTime() async {
     try {
-      final userHourTimeJson =
-          await _storage.getStorage(
-                key: _userHourTimeKey,
-              )
-              as String?;
+      final userHourTimeJson = await _storage.getStorage(
+        key: _userHourTimeKey,
+      ) as String?;
 
       if (userHourTimeJson == null) {
         return null;

@@ -6,8 +6,8 @@ class StorageServiceImpl implements StorageService {
   final Storage _storage;
 
   StorageServiceImpl({
-    required Storage storage,
-  }) : _storage = storage;
+    required this._storage,
+  });
 
   @override
   Future<int> clearAllStorage() async {

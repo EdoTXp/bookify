@@ -16,13 +16,10 @@ class DeleteAccountBloc extends Bloc<DeleteAccountEvent, DeleteAccountState> {
   final AuthService _authService;
 
   DeleteAccountBloc({
-    required StorageService storageService,
-    required LocalDatabaseService localDatabaseService,
-    required AuthService authService,
-  }) : _storageService = storageService,
-       _localDatabaseService = localDatabaseService,
-       _authService = authService,
-       super(DeleteAccountInitialState()) {
+    required this._storageService,
+    required this._localDatabaseService,
+    required this._authService,
+  }) : super(DeleteAccountInitialState()) {
     on<DeletedAccountEvent>(_deletedAccountEvent);
   }
 

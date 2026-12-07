@@ -62,12 +62,10 @@ class _LoanPageState extends State<LoanPage> {
           key: const Key('LoanEmptyState'),
           label: 'create-new-loan-button'.i18n(),
           onTap: () async {
-            final loanInserted =
-                await Navigator.pushNamed(
-                      context,
-                      LoanInsertionPage.routeName,
-                    )
-                    as bool?;
+            final loanInserted = await Navigator.pushNamed(
+              context,
+              LoanInsertionPage.routeName,
+            ) as bool?;
 
             if (loanInserted != null && loanInserted) {
               _refreshPage();

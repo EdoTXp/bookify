@@ -11,10 +11,9 @@ class GoogleAuthStrategy implements AuthStrategy {
   final FirebaseAuth _firebaseAuth;
 
   GoogleAuthStrategy({
-    required GoogleSignIn googleSignIn,
-    required FirebaseAuth firebaseAuth,
-  }) : _googleSignIn = googleSignIn,
-       _firebaseAuth = firebaseAuth;
+    required this._googleSignIn,
+    required this._firebaseAuth,
+  });
 
   @override
   Future<UserModel> signIn() async {

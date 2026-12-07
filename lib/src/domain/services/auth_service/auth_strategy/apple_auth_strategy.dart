@@ -14,8 +14,8 @@ class AppleAuthStrategy implements AuthStrategy {
   final FirebaseAuth _firebaseAuth;
 
   AppleAuthStrategy({
-    required FirebaseAuth firebaseAuth,
-  }) : _firebaseAuth = firebaseAuth;
+    required this._firebaseAuth,
+  });
 
   String _generateNonce([int length = 32]) {
     const charset =

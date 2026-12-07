@@ -10,17 +10,15 @@ class UserPageReadingTimeRepositoryImpl
   final String _userPageReadingTimeKey = 'userPageReadingTime';
 
   const UserPageReadingTimeRepositoryImpl({
-    required Storage storage,
-  }) : _storage = storage;
+    required this._storage,
+  });
 
   @override
   Future<UserPageReadingTimeModel> getUserPageReadingTime() async {
     try {
-      final pageReading =
-          await _storage.getStorage(
-                key: _userPageReadingTimeKey,
-              )
-              as int?;
+      final pageReading = await _storage.getStorage(
+        key: _userPageReadingTimeKey,
+      ) as int?;
 
       final userPageReadingTime = UserPageReadingTimeModel(
         pageReadingTimeSeconds: pageReading,

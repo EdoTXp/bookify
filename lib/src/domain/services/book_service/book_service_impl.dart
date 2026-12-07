@@ -19,16 +19,12 @@ class BookServiceImpl implements BookService {
   final BookCategoriesRepository _bookCategoriesRepository;
 
   BookServiceImpl({
-    required BooksRepository booksRepository,
-    required AuthorsRepository authorsRepository,
-    required CategoriesRepository categoriesRepository,
-    required BookAuthorsRepository bookAuthorsRepository,
-    required BookCategoriesRepository bookCategoriesRepository,
-  }) : _booksRepository = booksRepository,
-       _authorsRepository = authorsRepository,
-       _categoriesRepository = categoriesRepository,
-       _bookAuthorsRepository = bookAuthorsRepository,
-       _bookCategoriesRepository = bookCategoriesRepository;
+    required this._booksRepository,
+    required this._authorsRepository,
+    required this._categoriesRepository,
+    required this._bookAuthorsRepository,
+    required this._bookCategoriesRepository,
+  });
 
   @override
   Future<List<BookModel>> getAllBook() async {

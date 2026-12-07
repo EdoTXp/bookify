@@ -14,10 +14,9 @@ class AuthServiceImpl implements AuthService {
   final AuthStrategyFactory _authStrategyFactory;
 
   const AuthServiceImpl({
-    required AuthRepository authRepository,
-    required AuthStrategyFactory authStrategyFactory,
-  }) : _authRepository = authRepository,
-       _authStrategyFactory = authStrategyFactory;
+    required this._authRepository,
+    required this._authStrategyFactory,
+  });
 
   @override
   Stream<bool> userIsLoggedIn() {
@@ -114,8 +113,7 @@ class AuthServiceImpl implements AuthService {
       if (e.code == 'requires-recent-login') {
         throw const AuthException(
           AuthErrorCode.internalError,
-          descriptionMessage:
-              'Operation requires recent login. Please sign out and sign in again.',
+          descriptionMessage: 'Operation requires recent login. Please sign out and sign in again.',
         );
       }
       throw AuthException(

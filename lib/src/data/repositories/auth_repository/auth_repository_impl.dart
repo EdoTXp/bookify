@@ -9,17 +9,15 @@ class AuthRepositoryImpl implements AuthRepository {
   final String _userKey = 'user';
 
   const AuthRepositoryImpl({
-    required Storage storage,
-  }) : _storage = storage;
+    required this._storage,
+  });
 
   @override
   Future<UserModel?> getUserModel() async {
     try {
-      final userJson =
-          await _storage.getStorage(
-                key: _userKey,
-              )
-              as String?;
+      final userJson = await _storage.getStorage(
+        key: _userKey,
+      ) as String?;
 
       if (userJson == null) {
         return null;

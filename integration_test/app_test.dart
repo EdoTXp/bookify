@@ -547,6 +547,14 @@ Future<void> _testReadingsPage(PatrolIntegrationTester $) async {
   await $.pumpAndSettle();
   await _insertBookPicker($);
 
+  // Add pages to reading if the book has no page count defined
+  if ($(#PageCountField).exists) {
+    await $(#PageCountField).enterText('100');
+    await $.pumpAndSettle();
+
+    expect($('100'), findsOneWidget);
+  }
+
   await $(#AddReadingButton).tap();
   await $.pumpAndSettle(duration: const Duration(seconds: 4));
 

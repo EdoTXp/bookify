@@ -9,10 +9,9 @@ class BookcaseServiceImpl implements BookcaseService {
   final BookOnCaseRepository _bookOnCaseRepository;
 
   BookcaseServiceImpl({
-    required BookcaseRepository bookcaseRepository,
-    required BookOnCaseRepository bookOnCaseRepository,
-  }) : _bookcaseRepository = bookcaseRepository,
-       _bookOnCaseRepository = bookOnCaseRepository;
+    required this._bookcaseRepository,
+    required this._bookOnCaseRepository,
+  });
 
   @override
   Future<List<BookcaseModel>> getAllBookcases() async {

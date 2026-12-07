@@ -45,12 +45,10 @@ class _HourTimeSelectedWidgetState extends State<HourTimeSelectedWidget> {
     return Material(
       child: InkWell(
         onTap: () async {
-          final times =
-              await Navigator.of(context).pushNamed(
-                    TimePickerPage.routeName,
-                    arguments: widget.userHourTimeModel,
-                  )
-                  as List<TimeOfDay>?;
+          final times = await Navigator.of(context).pushNamed(
+            TimePickerPage.routeName,
+            arguments: widget.userHourTimeModel,
+          ) as List<TimeOfDay>?;
 
           if (times != null) {
             setState(() {

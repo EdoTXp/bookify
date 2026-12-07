@@ -152,6 +152,7 @@ class _ReadingsInsertionPageState extends State<ReadingsInsertionPage> {
                       Form(
                         key: _formKey,
                         child: TextFormField(
+                          key: const Key('PageCountField'),
                           controller: _pageCountEC,
                           cursorColor: colorScheme.secondary,
                           keyboardType: TextInputType.number,

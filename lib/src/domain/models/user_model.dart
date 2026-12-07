@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:bookify/src/core/enums/sign_in_type.dart';
 
 class UserModel {

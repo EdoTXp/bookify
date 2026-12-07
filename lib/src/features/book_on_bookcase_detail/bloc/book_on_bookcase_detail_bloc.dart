@@ -66,8 +66,7 @@ class BookOnBookcaseDetailBloc
         emit(
           BookOnBookcaseDetailErrorState(
             errorCode: LocalDatabaseErrorCode.operationFailed,
-            errorDescriptionMessage:
-                'Failed to delete the book from the bookcase. Please try again.',
+            errorDescriptionMessage: 'Failed to delete the book from the bookcase. Please try again.',
           ),
         );
         return;

@@ -48,7 +48,7 @@ class BookifyRatingWidget extends StatelessWidget {
     final ratedColor = this.ratedColor ?? colorScheme.secondary;
     final unratedColor = this.unratedColor ?? colorScheme.secondary;
 
-    return RatingBarIndicator(
+    return RatingBar.builder(
       rating: averageRating,
       unratedColor: unratedColor,
       itemSize: itemSize,

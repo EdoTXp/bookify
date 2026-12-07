@@ -41,8 +41,7 @@ class LoanInsertionBloc extends Bloc<LoanInsertionEvent, LoanInsertionState> {
         emit(
           LoanInsertionErrorState(
             errorCode: LocalDatabaseErrorCode.unknown,
-            errorDescriptionMessage:
-                'An error occurred while updating the book status to loaned. Verify is already loaned or if the book exists.',
+            errorDescriptionMessage: 'An error occurred while updating the book status to loaned. Verify is already loaned or if the book exists.',
           ),
         );
         return;

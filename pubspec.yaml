@@ -3,21 +3,21 @@ description: A Flutter project that helps you search for books, add them to your
 
 publish_to: "none"
 
-version: 2.17.0
+version: 2.17.1
 
 environment:
-  sdk: ">=3.11.0 <4.0.0"
+  sdk: ">=3.13.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
 
   dio: ^5.11.1 # Used to receive books through the Google Books API.
-  dio_cache_interceptor: ^4.0.7 # Used to cache the API responses.
+  dio_cache_interceptor: ^4.1.0 # Used to cache the API responses.
   provider: ^6.1.5+1 # Used for DI.
   flutter_bloc: ^9.1.2 # Used for state management.
-  cached_network_image: ^4.0.7 # Used to show the cover of the cached book.
-  flutter_rating_bar: ^4.0.1 # Used for show the book rating average.
+  cached_network_image: ^4.1.1 # Used to show the cover of the cached book.
+  flutter_rating_bar: ^5.0.0 # Used for show the book rating average.
   google_fonts: ^9.0.0 # Used for App Font.
   url_launcher: ^6.3.3 # Used to launch at the book store.
   mobile_scanner: ^7.5.0 # Used to access the camera and scan the ISBN code.
@@ -30,7 +30,7 @@ dependencies:
   stop_watch_timer: ^3.2.2 # Used to take reading time per page.
   audioplayers: ^6.8.1 # Used for play default alarm ringtone.
   wakelock_plus: ^1.8.2 # Used for keep the screen awake when timer is started.
-  permission_handler: ^13.0.2 # Used to request permission for contacts.
+  permission_handler: ^13.1.0 # Used to request permission for contacts.
   fast_contacts: ^6.0.0 # Used to get Phone Contacts.
   flutter_local_notifications: ^23.0.4 # Used for send notifications.
   flutter_timezone: ^5.1.1 # Used for get local timezone.
@@ -54,7 +54,7 @@ dependencies:
     sdk: flutter
 
   cupertino_icons: ^2.0.0 # Used for Cupertino Icons.
-  material_ui: ^1.11.1 # Used for Material UI components.
+  material_ui: ^1.12.0 # Used for Material UI components.
   cupertino_ui: ^1.1.7 # Used for Cupertino UI components.
 
 dev_dependencies:

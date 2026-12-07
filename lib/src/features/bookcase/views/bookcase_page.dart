@@ -100,12 +100,10 @@ class _BookcasePageState extends State<BookcasePage> {
   }
 
   Future<void> _onAddNewBookcase() async {
-    var bookcaseInsertionList =
-        await Navigator.pushNamed(
-              context,
-              BookcaseInsertionPage.routeName,
-            )
-            as List<Object?>?;
+    var bookcaseInsertionList = await Navigator.pushNamed(
+      context,
+      BookcaseInsertionPage.routeName,
+    ) as List<Object?>?;
 
     final isInserted = bookcaseInsertionList?[0] as bool?;
 

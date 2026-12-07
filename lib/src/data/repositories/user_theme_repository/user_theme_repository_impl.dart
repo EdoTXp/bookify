@@ -9,8 +9,8 @@ class UserThemeRepositoryImpl implements UserThemeRepository {
   final String _themeKey = 'theme';
 
   const UserThemeRepositoryImpl({
-    required Storage storage,
-  }) : _storage = storage;
+    required this._storage,
+  });
 
   @override
   Future<AppThemeMode> getThemeMode() async {

@@ -15,10 +15,9 @@ class FacebookAuthStrategy implements AuthStrategy {
   final FirebaseAuth _firebaseAuth;
 
   FacebookAuthStrategy({
-    required FacebookAuth facebookAuth,
-    required FirebaseAuth firebaseAuth,
-  }) : _facebookAuth = facebookAuth,
-       _firebaseAuth = firebaseAuth;
+    required this._facebookAuth,
+    required this._firebaseAuth,
+  });
 
   String _generateNonce([int length = 32]) {
     const charset =
